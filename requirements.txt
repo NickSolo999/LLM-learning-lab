@@ -1,0 +1,18 @@
+# Optional pip fallback for the notebook-first learning lab.
+# Preferred setup is Conda via environment.yml at the lab root.
+
+torch
+transformers>=4.40.0
+datasets
+jupyter
+jupyterlab
+matplotlib
+numpy
+pandas
+seaborn
+tqdm
+accelerate
+tokenizers
+sentencepiece
+mlx
+mlx-lm

@@ -1,0 +1,9 @@
+Explain ISO 26262 ASIL decomposition simply for a software engineer.
+
+Summarise the pros and cons of using Simulink in safety-critical development.
+
+Write a short Python script that loads a CSV of motor current against time and plots it.
+
+Give three practical robotics startup ideas with one sentence each on technical feasibility.
+
+Compare model-based design and handwritten embedded C for early control algorithm development.

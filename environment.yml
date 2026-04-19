@@ -1,0 +1,24 @@
+name: llm-learning-lab
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab
+  - ipykernel
+  - notebook
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - tqdm
+  - scipy
+  - sentencepiece
+  - pip:
+      - torch
+      - transformers>=4.40.0
+      - datasets
+      - accelerate
+      - tokenizers
+      - mlx
+      - mlx-lm
